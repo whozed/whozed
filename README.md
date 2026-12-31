@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-logo.jpg" width="84" alt="FF.Dev logo" />
+<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-logo.png" width="84" alt="FF.Dev logo" />
 
 ### Z — whozed
 
